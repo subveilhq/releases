@@ -2,9 +2,10 @@
 
 Prebuilt binaries for the [Subveil](https://subveil.dev) CLI.
 
-Subveil makes smaller, anonymized copies of PostgreSQL and MySQL databases. It runs inside your network or CI, so raw data never leaves your infrastructure.
+Subveil makes smaller, masked copies of PostgreSQL, MySQL and MariaDB databases. It runs inside your network or CI, so raw data never leaves your infrastructure.
 
-- **Documentation:** https://subveil.dev/docs
+- **Documentation:** [Subveil CLI documentation](https://subveil.dev/docs)
+- **Database guides:** [PostgreSQL](https://subveil.dev/postgresql) · [MySQL](https://subveil.dev/mysql) · [MariaDB](https://subveil.dev/mariadb)
 - **What changed in each version:** [versions/](versions/)
 
 This repository only hosts release binaries and notes. The source is private.
@@ -48,7 +49,11 @@ Add `--pg-client <major>` on Debian or Ubuntu to also install the matching Postg
 
 ## Supported databases
 
-PostgreSQL 14+, MySQL 8.0+ and MariaDB 10.6+ (with `engine: mysql`). The versions each release was tested on are listed in its notes under [versions/](versions/).
+- [PostgreSQL 14+ data masking and subsetting](https://subveil.dev/postgresql)
+- [MySQL 8.0+ data masking and subsetting](https://subveil.dev/mysql)
+- [MariaDB 10.6+ data masking and subsetting](https://subveil.dev/mariadb) (using `engine: mysql`)
+
+The versions each release was tested on are listed in its notes under [versions/](versions/) and in the [CLI documentation](https://subveil.dev/docs).
 
 ## Help
 
